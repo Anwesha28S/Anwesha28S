@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="590" viewBox="0 0 1100 590">
+<rect width="1100" height="590" rx="10" fill="#1e1e1e"/>
+<rect x="0" y="0" width="1100" height="40" fill="#303030"/>
+<circle cx="22" cy="20" r="6" fill="#ff5f57"/>
+<circle cx="44" cy="20" r="6" fill="#febc2e"/>
+<circle cx="66" cy="20" r="6" fill="#28c840"/>
+<text x="550" y="25" fill="#cccccc" font-family="Consolas, Liberation Mono, monospace" font-size="15" text-anchor="middle" xml:space="preserve">anwesha — Visual Studio Code</text>
+<rect x="0" y="40" width="50" height="522" fill="#333333"/>
+<rect x="50" y="40" width="215" height="522" fill="#252526"/>
+<rect x="265" y="40" width="835" height="36" fill="#252526"/>
+<rect x="265" y="40" width="175" height="36" fill="#1e1e1e"/>
+<rect x="265" y="40" width="175" height="2" fill="#007acc"/>
+<path d="M14 0h17v23H14z M9 5H5v23h17v-4" transform="translate(5 66)" fill="none" stroke="#aaaaaa" stroke-width="2" stroke-linejoin="round"/>
+<path d="M15 0a9 9 0 1 0 .1 0 M22 16l11 11" transform="translate(5 114)" fill="none" stroke="#aaaaaa" stroke-width="2" stroke-linejoin="round"/>
+<path d="M10 0v23 M10 12q20 0 20-12 M10 0a3 3 0 1 0 .1 0 M10 23a3 3 0 1 0 .1 0 M30 0a3 3 0 1 0 .1 0" transform="translate(5 163)" fill="none" stroke="#aaaaaa" stroke-width="2" stroke-linejoin="round"/>
+<path d="M8 8h24v16H8z M14 8V2h12v6 M2 12h6 M32 12h6 M2 20h6 M32 20h6" transform="translate(5 212)" fill="none" stroke="#aaaaaa" stroke-width="2" stroke-linejoin="round"/>
+<text x="65" y="64" fill="#aaaaaa" font-family="Consolas, Liberation Mono, monospace" font-size="13" text-anchor="start" xml:space="preserve">EXPLORER</text>
+<text x="64" y="93" fill="#dddddd" font-family="Consolas, Liberation Mono, monospace" font-size="15" text-anchor="start" xml:space="preserve">⌄ ANWESHA</text>
+<rect x="50" y="106" width="215" height="27" fill="#37373d"/>
+<text x="76" y="125" fill="#e5c07b" font-family="Consolas, Liberation Mono, monospace" font-size="14">neural_net.py</text>
+<text x="76" y="153" fill="#81b9e9" font-family="Consolas, Liberation Mono, monospace" font-size="14">algorithms.cpp</text>
+<text x="76" y="181" fill="#e5c07b" font-family="Consolas, Liberation Mono, monospace" font-size="14">backend.py</text>
+<text x="76" y="209" fill="#e5c07b" font-family="Consolas, Liberation Mono, monospace" font-size="14">test_system.py</text>
+<text x="76" y="237" fill="#d7ba7d" font-family="Consolas, Liberation Mono, monospace" font-size="14">skills.json</text>
+<text x="282" y="63" fill="#e5c07b" font-family="Consolas, Liberation Mono, monospace" font-size="14" text-anchor="start" xml:space="preserve">neural_net.py  ×</text>
+<text x="458" y="63" fill="#999999" font-family="Consolas, Liberation Mono, monospace" font-size="14" text-anchor="start" xml:space="preserve">algorithms.cpp</text>
+<text x="307" y="96" fill="#858585" font-family="Consolas, Liberation Mono, monospace" font-size="14" text-anchor="end" xml:space="preserve">1</text>
+<text x="324" y="96" fill="#6a9955" font-family="Consolas, Liberation Mono, monospace" font-size="16" text-anchor="start" xml:space="preserve"># A developer in continuous learning</text>
+<text x="307" y="116" fill="#858585" font-family="Consolas, Liberation Mono, monospace" font-size="14" text-anchor="end" xml:space="preserve">2</text>
+<text x="324" y="116" fill="#aaa" font-family="Consolas, Liberation Mono, monospace" font-size="16" text-anchor="start" xml:space="preserve"></text>
+<text x="307" y="136" fill="#858585" font-family="Consolas, Liberation Mono, monospace" font-size="14" text-anchor="end" xml:space="preserve">3</text>
+<text x="324" y="136" fill="#c586c0" font-family="Consolas, Liberation Mono, monospace" font-size="16" text-anchor="start" xml:space="preserve">class Developer:</text>
+<text x="307" y="156" fill="#858585" font-family="Consolas, Liberation Mono, monospace" font-size="14" text-anchor="end" xml:space="preserve">4</text>
+<text x="324" y="156" fill="#ce9178" font-family="Consolas, Liberation Mono, monospace" font-size="16" text-anchor="start" xml:space="preserve">    name = "Anwesha Sarkar"</text>
+<text x="307" y="176" fill="#858585" font-family="Consolas, Liberation Mono, monospace" font-size="14" text-anchor="end" xml:space="preserve">5</text>
+<text x="324" y="176" fill="#ce9178" font-family="Consolas, Liberation Mono, monospace" font-size="16" text-anchor="start" xml:space="preserve">    education = "NIT Rourkela"</text>
+<text x="307" y="196" fill="#858585" font-family="Consolas, Liberation Mono, monospace" font-size="14" text-anchor="end" xml:space="preserve">6</text>
+<text x="324" y="196" fill="#ce9178" font-family="Consolas, Liberation Mono, monospace" font-size="16" text-anchor="start" xml:space="preserve">    major = "Computer Science"</text>
+<text x="307" y="216" fill="#858585" font-family="Consolas, Liberation Mono, monospace" font-size="14" text-anchor="end" xml:space="preserve">7</text>
+<text x="324" y="216" fill="#aaa" font-family="Consolas, Liberation Mono, monospace" font-size="16" text-anchor="start" xml:space="preserve"></text>
+<text x="307" y="236" fill="#858585" font-family="Consolas, Liberation Mono, monospace" font-size="14" text-anchor="end" xml:space="preserve">8</text>
+<text x="324" y="236" fill="#9cdcfe" font-family="Consolas, Liberation Mono, monospace" font-size="16" text-anchor="start" xml:space="preserve">    passions = [</text>
+<text x="307" y="256" fill="#858585" font-family="Consolas, Liberation Mono, monospace" font-size="14" text-anchor="end" xml:space="preserve">9</text>
+<text x="324" y="256" fill="#ce9178" font-family="Consolas, Liberation Mono, monospace" font-size="16" text-anchor="start" xml:space="preserve">        "Competitive Programming",</text>
+<text x="307" y="276" fill="#858585" font-family="Consolas, Liberation Mono, monospace" font-size="14" text-anchor="end" xml:space="preserve">10</text>
+<text x="324" y="276" fill="#ce9178" font-family="Consolas, Liberation Mono, monospace" font-size="16" text-anchor="start" xml:space="preserve">        "Artificial Intelligence &amp; ML",</text>
+<text x="307" y="296" fill="#858585" font-family="Consolas, Liberation Mono, monospace" font-size="14" text-anchor="end" xml:space="preserve">11</text>
+<text x="324" y="296" fill="#ce9178" font-family="Consolas, Liberation Mono, monospace" font-size="16" text-anchor="start" xml:space="preserve">        "Neural Networks",</text>
+<text x="307" y="316" fill="#858585" font-family="Consolas, Liberation Mono, monospace" font-size="14" text-anchor="end" xml:space="preserve">12</text>
+<text x="324" y="316" fill="#ce9178" font-family="Consolas, Liberation Mono, monospace" font-size="16" text-anchor="start" xml:space="preserve">        "Backend Engineering",</text>
+<text x="307" y="336" fill="#858585" font-family="Consolas, Liberation Mono, monospace" font-size="14" text-anchor="end" xml:space="preserve">13</text>
+<text x="324" y="336" fill="#ce9178" font-family="Consolas, Liberation Mono, monospace" font-size="16" text-anchor="start" xml:space="preserve">        "Automation &amp; Testing"</text>
+<text x="307" y="356" fill="#858585" font-family="Consolas, Liberation Mono, monospace" font-size="14" text-anchor="end" xml:space="preserve">14</text>
+<text x="324" y="356" fill="#dcdcaa" font-family="Consolas, Liberation Mono, monospace" font-size="16" text-anchor="start" xml:space="preserve">    ]</text>
+<text x="307" y="376" fill="#858585" font-family="Consolas, Liberation Mono, monospace" font-size="14" text-anchor="end" xml:space="preserve">15</text>
+<text x="324" y="376" fill="#aaa" font-family="Consolas, Liberation Mono, monospace" font-size="16" text-anchor="start" xml:space="preserve"></text>
+<text x="307" y="396" fill="#858585" font-family="Consolas, Liberation Mono, monospace" font-size="14" text-anchor="end" xml:space="preserve">16</text>
+<text x="324" y="396" fill="#dcdcaa" font-family="Consolas, Liberation Mono, monospace" font-size="16" text-anchor="start" xml:space="preserve">    def mission(self):</text>
+<text x="307" y="416" fill="#858585" font-family="Consolas, Liberation Mono, monospace" font-size="14" text-anchor="end" xml:space="preserve">17</text>
+<text x="324" y="416" fill="#ce9178" font-family="Consolas, Liberation Mono, monospace" font-size="16" text-anchor="start" xml:space="preserve">        return "RESET -&gt; RESTART -&gt; REVIVE"</text>
+<rect x="265" y="440" width="835" height="122" fill="#181818"/>
+<rect x="265" y="440" width="835" height="1" fill="#444444"/>
+<text x="282" y="461" fill="#bbbbbb" font-family="Consolas, Liberation Mono, monospace" font-size="13" text-anchor="start" xml:space="preserve">PROBLEMS    OUTPUT    TERMINAL</text>
+<rect x="481" y="466" width="75" height="1" fill="#cccccc"/>
+<text x="282" y="488" fill="#6a9955" font-family="Consolas, Liberation Mono, monospace" font-size="15" text-anchor="start" xml:space="preserve">anwesha@dev:~$ python neural_net.py</text>
+<text x="282" y="510" fill="#cccccc" font-family="Consolas, Liberation Mono, monospace" font-size="15" text-anchor="start" xml:space="preserve">Loading algorithms and neural networks...</text>
+<text x="282" y="532" fill="#89d185" font-family="Consolas, Liberation Mono, monospace" font-size="15" text-anchor="start" xml:space="preserve">RESET -&gt; RESTART -&gt; REVIVE</text>
+<text x="282" y="552" fill="#6a9955" font-family="Consolas, Liberation Mono, monospace" font-size="15" text-anchor="start" xml:space="preserve">anwesha@dev:~$</text>
+<rect x="423" y="539" width="8" height="16" fill="#cccccc"><animate attributeName="opacity" values="1;1;0;0;1" dur="1.2s" repeatCount="indefinite"/></rect>
+<rect x="0" y="562" width="1100" height="28" fill="#007acc"/>
+<text x="15" y="581" fill="#ffffff" font-family="Consolas, Liberation Mono, monospace" font-size="14" text-anchor="start" xml:space="preserve">⑂ main    ✓ 0    ⚠ 0</text>
+<text x="1084" y="581" fill="#ffffff" font-family="Consolas, Liberation Mono, monospace" font-size="14" text-anchor="end" xml:space="preserve">Python    UTF-8    Ln 17, Col 1</text>
+</svg>
