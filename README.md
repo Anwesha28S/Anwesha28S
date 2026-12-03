@@ -38,7 +38,7 @@ while (curious) {
 }
 ```
 
-[Codeforces](https://codeforces.com/profile/Anweshaaa28_) 
+[Codeforces](https://codeforces.com/profile/Anweshaaa28) 
 · [CodeChef](https://www.codechef.com/users/sarkaranwesha) · [LeetCode](https://leetcode.com/u/Anwesha_123/)
 
 ## `03` · backend.py
