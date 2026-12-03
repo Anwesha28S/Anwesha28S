@@ -20,7 +20,8 @@ interests = [
     "Machine Learning",
     "Deep Learning",
     "RAG",
-    "Agentic AI"
+    "Agentic AI",
+    "Backend Systems"
 ]
 ```
 
@@ -37,8 +38,8 @@ while (curious) {
 }
 ```
 
-[Codeforces](https://codeforces.com/profile/Anwesha123_) 
-· CodeChef · LeetCode
+[Codeforces](https://codeforces.com/profile/Anweshaaa28_) 
+· [CodeChef](https://www.codechef.com/users/sarkaranwesha) · [LeetCode](https://leetcode.com/u/Anwesha_123/)
 
 ## `03` · backend.py
 
